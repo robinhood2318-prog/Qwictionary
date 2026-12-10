@@ -72,8 +72,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .score.blank{background:transparent;box-shadow:none}
 .tile{-webkit-touch-callout:none;-webkit-user-select:none;touch-action:manipulation;width:46px;height:46px;border-radius:6px;background:var(--tile);border:1px solid var(--tile-edge);border-bottom-width:3px;display:grid;place-items:center;font:600 21px var(--serif);text-transform:uppercase;user-select:none;transition:background .15s,color .15s,border-color .15s}
 .len5 .tile{width:42px;height:42px;font-size:19px}
-.tile.out{background:var(--red);border-color:var(--red-dark);color:#fff}
+.tile.out{border-color:var(--red);border-bottom-color:var(--red-dark);box-shadow:inset 0 0 0 2px var(--red)}
 .tile.in{border-color:var(--green);border-bottom-color:var(--green-dark);box-shadow:inset 0 0 0 2px var(--green)}
+.tile.dead{background:var(--red);border-color:var(--red-dark);color:#fff;box-shadow:none}
 .tile.solved{background:var(--green);border-color:var(--green-dark);color:#fff;box-shadow:none}
 .tile.empty{background:#ebe4d7;border-color:#e0d8c9}
 .tile.typed{animation:pop .12s ease-out}
@@ -87,7 +88,9 @@ button{font:inherit;color:inherit;border:0;background:none;cursor:pointer}
 .krow{display:flex;justify-content:center;gap:5px;margin-bottom:7px}
 .key{flex:1;min-width:0;padding:0;max-width:40px;height:46px;border-radius:6px;background:var(--tile);border:1px solid var(--tile-edge);border-bottom-width:3px;font:600 17px var(--serif);display:grid;place-items:center;user-select:none;touch-action:manipulation}
 .key:active{transform:translateY(1px)}
-.key.out{background:var(--red);border-color:var(--red-dark);color:#fff}
+.key.out{border-color:var(--red-dark);box-shadow:inset 0 0 0 2px var(--red)}
+.key.dead{background:var(--red);border-color:var(--red-dark);color:#fff;cursor:not-allowed}
+.key.dead:active{transform:none}
 .key.in{box-shadow:inset 0 0 0 2px var(--green);border-color:var(--green-dark)}
 .key.hinted::after{content:"";position:absolute}
 .key.wide{max-width:58px;flex:1.4;font-size:18px;background:#b9b1a3;border-color:#a39a8b;color:#fff}
@@ -180,7 +183,7 @@ table.scores tr.lead td{font-weight:700;color:var(--navy)}
 .picker.below::after{bottom:auto;top:-6px;box-shadow:-2px -2px 3px rgba(0,0,0,.06)}
 @keyframes pick{from{opacity:0;transform:translateY(6px) scale(.9)}}
 .mini{width:40px;height:40px;border-radius:6px;font:600 18px var(--serif);display:grid;place-items:center;border:1px solid var(--tile-edge);border-bottom-width:3px;background:var(--tile);color:var(--ink)}
-.mini.out{background:var(--red);border-color:var(--red-dark);color:#fff}
+.mini.out{border-color:var(--red-dark);box-shadow:inset 0 0 0 2px var(--red)}
 .mini.in{border-color:var(--green-dark);box-shadow:inset 0 0 0 2px var(--green)}
 .mini.current{outline:2px solid var(--navy);outline-offset:2px}
 .mini:active{transform:scale(.92)}

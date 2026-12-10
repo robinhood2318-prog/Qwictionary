@@ -114,14 +114,11 @@
     var board = $("board");
     board.className = "board len" + G.len;
     var html = "";
-    if (!G.guesses.length) {
-      html += '<div class="hint-line">Guess any ' + G.len + "-letter word. The circle shows how many of its letters are in the hidden word.<br>Touch and hold a letter tile to mark it out (red) or in (green). A score of 0 marks its letters red for you.</div>";
-    }
     G.guesses.forEach(function (g) {
       var sc = scoreOf(g, G.target), win = g === G.target;
       html += '<div class="row"><div class="score ' + (win ? "win" : sc ? "pos" : "zero") + '">' + (win ? "✓" : sc) + "</div>";
       for (var i = 0; i < g.length; i++) {
-        var L = g[i], cls = win ? "solved" : (G.marks[L] || "");
+        var L = g[i], cls = win ? "solved" : markClass(L);
         html += '<div class="tile ' + cls + '" data-mark="' + L + '">' + L + "</div>";
       }
       html += "</div>";
@@ -130,7 +127,7 @@
       html += '<div class="row input" id="input-row"><div class="score blank"></div>';
       for (var j = 0; j < G.len; j++) {
         var ch = G.input[j];
-        html += '<div class="tile ' + (ch ? (G.marks[ch] || "") + (j === G.input.length - 1 ? " typed" : "") : "empty") + '">' + (ch || "") + "</div>";
+        html += '<div class="tile ' + (ch ? markClass(ch) + (j === G.input.length - 1 ? " typed" : "") : "empty") + '">' + (ch || "") + "</div>";
       }
       html += "</div>";
     }
@@ -139,13 +136,21 @@
     renderKeys();
   }
 
+  // Letters ruled out automatically (a guess scored 0) are filled red;
+  // letters the player marked by hand get a red or green border.
+  function markClass(L) {
+    if (G.locked && G.locked.indexOf(L) >= 0) return "dead";
+    return G.marks[L] || "";
+  }
+
   function renderKeys() {
     var html = "";
     KB.forEach(function (row, r) {
       html += '<div class="krow">';
       for (var i = 0; i < row.length; i++) {
         var L = row[i];
-        html += '<button class="key ' + (G.marks[L] || "") + '" data-key="' + L + '">' + L + "</button>";
+        var mc = markClass(L);
+        html += '<button class="key ' + mc + '" data-key="' + L + '"' + (mc === "dead" ? ' aria-disabled="true"' : "") + ">" + L + "</button>";
       }
       if (r === 2) html += '<button class="key wide" data-key="BACK" aria-label="Delete">⌫</button>';
       html += "</div>";
@@ -191,6 +196,7 @@
 
   function typeLetter(L) {
     if (!G || G.done) return;
+    if (G.locked && G.locked.indexOf(L) >= 0) { toast(L + " is not in the word"); return; }
     if (G.input.length < G.len) { G.input += L; renderGame(); }
   }
   function backspace() { if (!G || G.done) return; G.input = G.input.slice(0, -1); renderGame(); }
