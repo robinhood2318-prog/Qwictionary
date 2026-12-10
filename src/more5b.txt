@@ -1,0 +1,55 @@
+ACIDS|Vinegar gets its sourness from acetic acid.
+ALIEN|The 'Wow! signal', a strong radio burst detected in 1977, has never been explained or seen again.
+AMBER|Amber is fossilised tree resin, and sometimes holds insects trapped millions of years ago.
+ANGLE|The angles inside any triangle on a flat surface always add up to 180 degrees.
+ARGON|Argon makes up almost 1% of the air you breathe.
+ATOMS|Atoms are mostly empty space.
+BLAST|The 1883 eruption of Krakatoa was heard nearly 5,000 km away.
+BONDS|A diamond is so hard because each carbon atom is tightly bonded to four others.
+CHALK|Chalk is made of the tiny shells of ancient marine plankton.
+CLOUD|An average cumulus cloud can weigh around 500 tonnes, about as much as a few hundred cars.
+CRUST|Earth's crust is thinnest under the oceans, often just 5 to 10 km thick.
+DELTA|The Ganges–Brahmaputra delta is the largest river delta in the world.
+DEPTH|The Challenger Deep in the Pacific is nearly 11 km deep.
+FLAME|A candle flame's blue base is the hottest part.
+FLASH|A lightning bolt is about five times hotter than the surface of the Sun.
+FROST|Frost forms when water vapour turns straight into ice without becoming liquid first.
+GLOBE|The oldest surviving terrestrial globe, the 'Erdapfel', was made in Nuremberg in 1492.
+HUMID|Humid heat feels hotter because sweat evaporates more slowly, so your body cools less.
+LIGHT|Light from the Sun takes about 8 minutes and 20 seconds to reach Earth.
+MAGMA|Magma is called lava once it erupts onto the surface.
+METAL|Mercury is the only metal that is liquid at room temperature.
+OCEAN|More than 80% of the ocean remains unmapped in high detail and unexplored.
+PLANT|Plants make their own food from sunlight, water and carbon dioxide by photosynthesis.
+POLAR|Antarctica is technically a desert, as it receives very little precipitation.
+PRISM|Isaac Newton used prisms to show that white light is a mixture of colours.
+QUAKE|The strongest earthquake ever recorded hit Chile in 1960, at magnitude 9.5.
+RADAR|'Radar' is an acronym: RAdio Detection And Ranging.
+SLATE|Slate splits into thin, flat sheets, which is why it's been used for roofs and school writing boards.
+SOLID|Glass is an amorphous solid: its atoms are disordered like a liquid's but locked in place.
+SONIC|Concorde flew at about twice the speed of sound.
+STEAM|Steam engines powered the Industrial Revolution after James Watt's improvements in the 1760s–70s.
+STONE|The Stonehenge bluestones were carried more than 200 km from Wales.
+STORM|The Great Red Spot on Jupiter is a storm bigger than Earth that has raged for centuries.
+TIDES|The Bay of Fundy in Canada has the highest tides in the world, up to about 16 metres.
+WATER|Water is one of the few substances that expands when it freezes, which is why ice floats.
+BRAIN|Your brain has around 86 billion neurons.
+HEART|A human heart beats about 100,000 times a day.
+LIVER|The liver is the only human organ that can regrow to its full size after part of it is removed.
+LUNGS|The left lung is slightly smaller than the right, to make room for the heart.
+MOUTH|Your mouth makes around a litre of saliva a day.
+PULSE|You can feel your pulse in your wrist because the radial artery runs close to the skin there.
+THUMB|Opposable thumbs let humans grip and handle tools precisely.
+WRIST|The wrist contains eight small carpal bones.
+BLINK|People blink around 15 to 20 times a minute.
+DREAM|Most vivid dreams happen during REM sleep, when the eyes dart about under closed lids.
+FEVER|A fever is the body raising its temperature to help fight infection.
+HABIT|Research suggests forming a new habit takes about two months on average, though it varies a lot.
+LAUGH|Laughter is contagious; people are far more likely to laugh with others than alone.
+SNORE|Snoring is caused by relaxed tissues in the throat vibrating as air passes.
+SWEAT|Humans have millions of sweat glands, more than almost any other mammal for their size.
+TASTE|Your taste buds are replaced roughly every one to two weeks.
+TOUCH|Fingertips are among the most touch-sensitive parts of the body.
+VOICE|Your voice sounds different on recordings because you normally hear it partly through your skull bones.
+TONIC|Tonic water glows under ultraviolet light because of the quinine in it.
+VIRUS|Viruses are so small that millions could fit on the head of a pin.

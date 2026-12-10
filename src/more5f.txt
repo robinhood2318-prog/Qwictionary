@@ -1,0 +1,76 @@
+ACORN|A single oak can produce around 10 million acorns over its lifetime.
+ALBUM|The best-selling album of all time is Michael Jackson's 'Thriller', released in 1982.
+ALOUD|Reading aloud helps people remember text better than reading silently, research suggests.
+ANGRY|Angry bees release an alarm scent that smells a bit like bananas.
+ARENA|The Colosseum in Rome could hold an estimated 50,000 or more spectators.
+BLOCK|LEGO bricks made today still fit those made in 1958.
+BLUSH|Humans are the only animals known to blush.
+CHIRP|You can roughly estimate the temperature from how fast crickets chirp.
+CRISP|Crisp apples snap because their cells are full of water and burst cleanly when bitten.
+CRUMB|Ants can carry crumbs many times their own weight.
+DECOY|Wooden duck decoys have been used by hunters in North America for at least 2,000 years.
+DIARY|Anne Frank's diary, written while hiding in Amsterdam, has been translated into more than 70 languages.
+DRAWN|The first animated cartoons were drawn by hand, frame by frame, on paper.
+DUSKY|Dusky dolphins are famous for their acrobatic leaps and flips.
+FIBER|Undersea fibre-optic cables carry most of the world's internet traffic.
+FROGS|Some frogs can freeze solid in winter and thaw back to life in spring.
+GLINT|A cat's eyes glint in the dark because of a reflective layer behind the retina.
+GLORY|Morning glory flowers open in the morning and usually wilt by afternoon.
+GOURD|Gourds were among the first plants grown by people, used as containers.
+HAIKU|A haiku has three lines with five, seven and five syllables in its traditional form.
+HAZEL|Hazel trees were valued for their flexible rods, woven into fences and walls.
+HEIST|In 1990, thirteen artworks worth hundreds of millions of dollars were stolen from a Boston museum; none have been recovered.
+HIKER|Ötzi the Iceman, a 5,300-year-old body found in the Alps in 1991, was discovered by hikers.
+IVORY|Ivory is the material of elephant tusks; international trade in it has been banned since 1989.
+JOKER|The joker was added to card decks in America in the 1860s, for a game called euchre.
+MAGIC|Harry Houdini was famous for escaping from handcuffs, chains and water tanks.
+MOLAR|Elephants grow six sets of molars in their lifetime.
+MOULD|Blue cheese gets its veins from mould, often Penicillium roqueforti.
+NOBLE|Noble gases like neon and argon rarely react with other elements.
+OUNCE|The ounce comes from the Latin 'uncia', a twelfth part.
+PERCH|Birds don't fall off perches while sleeping because tendons lock their toes in place.
+POLKA|The polka came from Bohemia, in today's Czech Republic, in the 1830s.
+RIVET|The Eiffel Tower is held together by about 2.5 million rivets.
+SIREN|In Greek myth, Sirens lured sailors with their songs; Odysseus had himself tied to the mast to hear them safely.
+SNOWY|Snowy owls hunt in daylight during the endless days of the Arctic summer.
+SPIKE|Porcupines can have around 30,000 quills.
+STRIP|Comic strips first appeared regularly in newspapers in the 1890s.
+SWAMP|Florida's Everglades is the only place in the world where alligators and crocodiles live side by side.
+TIDAL|Tidal power stations make electricity from the rising and falling sea.
+TOPAZ|Pure topaz is colourless; its colours come from impurities and treatment.
+VOWEL|'Strengths' is a long English word with only one vowel.
+WAGON|Covered wagons carried hundreds of thousands of settlers along the Oregon Trail in the 1800s.
+WEDGE|The wedge is one of the six classic simple machines.
+WINDY|Chicago is nicknamed 'The Windy City', but it's not especially windy compared with other US cities.
+WORLD|More than half of the world's people now live in cities.
+BLEND|Blending two colours of paint subtracts light, which is why mixing them gives darker shades.
+BLOWN|Glassblowing was invented around the 1st century BC in the eastern Mediterranean.
+CROAK|In most frog species it's the males that croak, calling to attract mates.
+FORTH|The Forth Bridge in Scotland, opened in 1890, is a UNESCO World Heritage Site.
+GLYPH|Egyptian hieroglyphs include more than 700 different signs.
+PLUMB|A plumb line, a weight on a string, has been used to find true vertical since ancient Egypt.
+THORN|Old English used the letter thorn (þ) for the 'th' sound.
+WOVEN|The oldest known woven baskets are about 10,000 years old.
+GRAVY|Gravy boats, special jugs for serving gravy, became fashionable in 18th-century England.
+LUNCH|The sandwich is said to be named after the Earl of Sandwich, who ate meat between bread so he could keep playing cards.
+PIXEL|'Pixel' is short for 'picture element'.
+SCONE|Whether 'scone' rhymes with 'gone' or 'bone' divides people across Britain.
+WAFER|Ice-cream wafers and cones became popular around the 1904 St Louis World's Fair.
+JUICE|Orange juice tastes bitter after brushing your teeth because toothpaste briefly dulls your sweet taste receptors.
+BACON|'Bring home the bacon' may come from an old English custom of awarding bacon to faithful married couples.
+COUCH|'Couch potato' was coined in the US in the 1970s.
+QUILT|Quilts were used as padding under armour in medieval Europe.
+STOVE|Benjamin Franklin designed an efficient iron stove in about 1742.
+PORCH|'Porch' comes from the Latin 'porticus', a covered walkway.
+TRUCK|Monster trucks began as pickup trucks with giant tyres in the late 1970s.
+PEDAL|Early bicycles, like the 'boneshaker' of the 1860s, had pedals fixed directly to the front wheel.
+BRAKE|Disc brakes on cars became common after they helped Jaguar win at Le Mans in 1953.
+BURNT|Burnt toast smells strong because of chemicals made in the Maillard reaction and charring.
+BLEAK|The bleak is a small silvery fish whose scales were once used to make fake pearls.
+BRIEF|The shortest war in history, between Britain and Zanzibar in 1896, lasted under an hour.
+FJORD|Norway's Sognefjord is over 200 km long.
+GAUZE|'Gauze' may be named after Gaza, once known for its fine fabric.
+PLANK|'Walking the plank' was rarer among real pirates than stories suggest.
+SCALP|Your scalp has about 100,000 hair follicles.
+SPOUT|Humpback whales' spouts are bushy, while blue whales' are tall and narrow.
+VOGUE|The fashion magazine Vogue was first published in 1892.

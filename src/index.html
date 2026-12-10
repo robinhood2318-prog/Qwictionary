@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#f4efe6">
+<title>Wordsleuth</title>
+<style>/*CSS*/</style>
+</head>
+<body>
+<div id="app">
+
+  <section class="screen" id="scr-home">
+    <div class="home">
+      <img class="logo" style="margin-bottom:18px" src="/*LOGO*/" alt="Wordsleuth">
+      <div class="menu-list">
+        <button class="btn primary" id="play4" data-len="4">Play · 4 letters</button>
+        <button class="btn primary" id="play5" data-len="5">Play · 5 letters</button>
+        <button class="btn primary" data-go="mpsetup">Multiplayer</button>
+        <button class="btn secondary" data-go="stats">Statistics</button>
+        <button class="btn secondary" data-act="tutorial">How to play</button>
+        <button class="btn secondary" data-go="settings">Settings</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="scr-settings">
+    <div class="topbar"><button class="iconbtn" data-go="home" aria-label="Back">‹</button><h2>Settings</h2><div class="spacer"></div></div>
+    <div class="scroll" id="settings-body"></div>
+  </section>
+
+  <section class="screen" id="scr-game">
+    <div class="game-head">
+      <img src="/*EMBLEM*/" alt="" style="width:38px;height:38px;border-radius:8px">
+      <div class="mid"><div class="title" id="g-title"></div><div class="attempts" id="g-attempts"></div><div class="par" id="g-par"></div></div>
+      <div class="hint-count" id="g-hints"></div>
+    </div>
+    <div class="board" id="board"></div>
+    <div class="keys">
+      <div id="keys-grid"></div>
+      <p class="tip">Touch and hold a tile to mark a letter out or in</p>
+      <div class="actions">
+        <button class="small" data-act="menu">MENU</button>
+        <button class="submit" id="btn-submit" data-act="submit">SUBMIT</button>
+        <button class="small" id="btn-hint" data-act="hint">HINT</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="scr-stats">
+    <div class="topbar"><button class="iconbtn" data-go="home" aria-label="Back">‹</button><h2>Your Statistics</h2><div class="spacer"></div></div>
+    <div class="scroll" id="stats-body"></div>
+  </section>
+
+  <section class="screen" id="scr-tutorial">
+    <div class="topbar"><div class="spacer"></div><h2>How to Play</h2><div class="spacer"></div></div>
+    <div class="tut" id="tut-body"></div>
+  </section>
+
+  <section class="screen" id="scr-mpsetup">
+    <div class="topbar"><button class="iconbtn" data-go="home" aria-label="Back">‹</button><h2>Multiplayer</h2><div class="spacer"></div></div>
+    <div class="scroll" id="mp-body"></div>
+  </section>
+
+  <section class="screen" id="scr-pass">
+    <div class="pass" id="pass-body"></div>
+  </section>
+
+  <div class="overlay" id="overlay"><div class="modal" id="modal"></div></div>
+  <div class="picker" id="picker"></div>
+  <div class="toast" id="toast"></div>
+</div>
+<script>/*PACKS*/</script>
+<script>/*DICT*/</script>
+<script>/*APP*/</script>
+</body>
+</html>

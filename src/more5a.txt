@@ -1,0 +1,60 @@
+BISON|American bison once numbered in the tens of millions; by 1889 fewer than about 1,100 were left.
+CRANE|Cranes perform elaborate dances, leaping and bowing, especially during courtship.
+EGRET|Egret feathers were so fashionable on hats around 1900 that hunting nearly wiped the birds out.
+FINCH|The beaks of Galápagos finches helped Darwin develop his ideas about evolution.
+GECKO|Most geckos have no eyelids and lick their eyes to keep them clean.
+HORSE|Horses can sleep standing up, thanks to a system that locks their legs in place.
+HOUND|A bloodhound's sense of smell is so reliable that its trailing has been used as evidence in court.
+LOUSE|Head lice can't jump or fly; they spread by crawling from hair to hair.
+OKAPI|The okapi looks part zebra, but its closest living relative is the giraffe.
+PRAWN|Some prawns and shrimp can make loud cracking sounds with their claws.
+QUAIL|Quail eggs are speckled, and each hen's pattern is distinctive.
+RAVEN|Ravens can solve puzzles and plan ahead, rivalling great apes in some tests.
+ROBIN|The American robin is a thrush and is not closely related to the European robin.
+SKUNK|A skunk's spray can be smelled more than a kilometre away downwind.
+SNAIL|Some snails can seal themselves in their shells and sleep for many months through dry weather.
+SNAKE|Snakes smell with their tongues, flicking scent particles to an organ in the roof of the mouth.
+STORK|White storks often return to the same nest, adding to it year after year.
+SWIFT|Common swifts can stay airborne for ten months without landing, even sleeping on the wing.
+TAPIR|A tapir's short trunk is formed from its nose and upper lip.
+TROUT|Rainbow trout get their name from the pink-purple stripe along their sides.
+VIPER|Pit vipers sense the body heat of prey with special pits between their eyes and nostrils.
+CORAL|Coral reefs cover under 1% of the ocean floor but support about a quarter of all marine species.
+DAISY|'Daisy' comes from 'day's eye', because the flower opens in the morning and closes at night.
+LOTUS|Lotus leaves repel water and dirt thanks to tiny bumps and waxy coating.
+MAPLE|It takes about 40 litres of maple sap to make one litre of maple syrup.
+MANGO|India produces more mangoes than any other country.
+LEMON|Lemons float in water but limes usually sink.
+OLIVE|Some olive trees in the Mediterranean are thought to be well over 1,000 years old.
+PEACH|Peaches originated in China, where they are a symbol of long life.
+GRAPE|Raisins are dried grapes; sultanas come from particular light-coloured varieties.
+CHIVE|Chives belong to the same plant family as onions, garlic and leeks.
+BASIL|'Basil' comes from the Greek 'basilikon', meaning royal.
+CUMIN|Cumin has been used for thousands of years and was found in ancient Egyptian tombs.
+THYME|Ancient Egyptians used thyme in embalming.
+CLOVE|Cloves are the dried flower buds of a tree native to Indonesia's Maluku Islands.
+BREAD|Sourdough bread rises using wild yeast and bacteria instead of commercial yeast.
+FLOUR|In medieval English, 'flour' and 'flower' were the same word, meaning the finest part of the grain.
+SUGAR|Sugar cane was first domesticated in New Guinea thousands of years ago.
+SPICE|In 1667 the Dutch kept the tiny nutmeg island of Run and let the English keep Manhattan.
+CHILI|Chilli plants came from the Americas; they reached India only in the 1500s with Portuguese traders.
+CREAM|Whipped cream holds its shape because fat droplets trap air bubbles.
+DOUGH|Bakers knead dough to develop gluten, the stretchy protein network that traps gas.
+HONEY|Honey found in ancient Egyptian tombs was still edible after thousands of years.
+MELON|Watermelons are about 92% water.
+NACHO|Nachos were invented around 1943 by Ignacio 'Nacho' Anaya in Mexico.
+ONION|Onions were so prized in ancient Egypt that they were placed in tombs.
+RAMEN|Instant ramen was invented by Momofuku Ando in Japan in 1958.
+SYRUP|Golden syrup tins still show a lion and bees, with the motto 'Out of the strong came forth sweetness'.
+TANGO|The tango was born in the working-class districts of Buenos Aires and Montevideo in the late 1800s.
+YEAST|Yeast is a single-celled fungus; a gram of it holds billions of cells.
+BRUSH|Tooth brushes with bristles were first mass-produced in England by William Addis around 1780.
+KNIFE|The table knife was given a rounded tip in 17th-century France, reportedly by order of Cardinal Richelieu.
+PAINT|Prehistoric cave paintings in Indonesia include some of the oldest known figurative art, over 40,000 years old.
+BRICK|Bricks have been made for about 9,000 years; early ones were dried mud, later ones fired in kilns.
+MOTEL|'Motel' is a blend of 'motor' and 'hotel'.
+TRAIN|The Japanese Shinkansen bullet train started running in 1964.
+YACHT|The word 'yacht' comes from the Dutch 'jacht', meaning hunting, for fast ships.
+CANOE|'Canoe' comes from a Caribbean Taíno word, recorded by Columbus.
+METRO|The Moscow Metro is famous for its grand, palace-like stations.
+SCOUT|The Scout movement was founded by Robert Baden-Powell in 1907–08.

@@ -1,0 +1,48 @@
+BOSS|'Boss' comes from the Dutch 'baas', meaning master.
+COMB|Combs are among the oldest known tools for grooming; carved bone combs date back thousands of years.
+NERD|The word 'nerd' first appeared in print in Dr. Seuss's 1950 book 'If I Ran the Zoo'.
+JINX|'Jinx' may come from the jynx, a bird once used in charms and spells.
+LOGO|'Logo' is short for 'logotype', from the Greek 'logos', word.
+POSH|The story that 'posh' stands for 'port out, starboard home' is a popular myth with no evidence behind it.
+QUIZ|A tale says 'quiz' was invented for a bet in Dublin, but there's no real evidence for it.
+SNOB|'Snob' once meant a shoemaker, then someone of low rank, before it meant someone who looks down on others.
+SPAM|Junk email was named 'spam' after a Monty Python sketch in which the word is repeated endlessly.
+YETI|'Yeti' comes from Sherpa words and is often translated as 'rock bear'.
+ZANY|'Zany' comes from 'Zanni', a clown character in Italian commedia dell'arte.
+ALOE|Aloe vera gel has been used on the skin since ancient Egyptian times.
+BLOG|'Blog' is short for 'weblog', a word coined in 1997.
+FLUX|'Flux' comes from the Latin 'fluxus', meaning flowing.
+OGRE|'Ogre' first appeared in French fairy tales, notably in Charles Perrault's stories of 1697.
+PAWN|In chess, a pawn that reaches the far side of the board can become a queen.
+RUNE|Runes were the letters of early Germanic alphabets; the Viking version had just 16.
+WORD|A word that reads the same backwards, like 'level', is a palindrome.
+YOGA|Yoga comes from the Sanskrit 'yuj', meaning to join or yoke.
+ZERO|The idea of zero as a number in its own right was developed by Indian mathematicians, including Brahmagupta in AD 628.
+FOUR|Four is the only number whose English name has as many letters as its value.
+FIVE|Most mammals, from bats to whales, have the same basic five-digit limb plan.
+NINE|A cat is said to have nine lives in English, but six in some Spanish- and Arabic-speaking traditions.
+SUMO|Sumo wrestlers throw salt into the ring before a bout to purify it.
+GOLF|The first golf course to have 18 holes was St Andrews in Scotland, which set the standard in 1764.
+POLO|Polo was played in ancient Persia over 2,000 years ago.
+JUDO|Judo, meaning 'gentle way', was founded in Japan by Kano Jigoro in 1882.
+NETS|Basketball was invented in 1891 by James Naismith, using peach baskets as goals.
+PUCK|An ice-hockey puck is frozen before games so it slides better and bounces less.
+OARS|In rowing, each person has one oar in 'sweep' boats and two in 'sculling' boats.
+DART|A dartboard's numbers are arranged so that big numbers sit beside small ones, to punish inaccuracy.
+BYTE|A byte usually means 8 bits, enough for 256 different values.
+CHIP|Modern computer chips can hold tens of billions of transistors.
+FONT|The font Comic Sans was designed in 1994 by Vincent Connare for a cartoon dog in Microsoft software.
+ICON|'Icon' comes from the Greek 'eikon', meaning image.
+MENU|'Menu' comes from French, meaning small or detailed: a detailed list of dishes.
+BOTS|'Robot' and its short form 'bot' come from Karel Čapek's 1920 play R.U.R.
+PING|'Ping', the network test, was named after the sound of sonar.
+CHEF|'Chef' is short for the French 'chef de cuisine', head of the kitchen.
+MONK|Monks in medieval Europe copied books by hand, sometimes spending years on one.
+VETS|'Vet' is short for veterinarian, from the Latin 'veterinae', working animals.
+JURY|The idea of a jury of ordinary citizens goes back in part to ancient Athens, where juries could be hundreds strong.
+HERO|'Hero' comes from the Greek 'heros', a demigod or warrior.
+HYMN|'Amazing Grace' was written by John Newton, a former slave-ship captain who became a clergyman.
+LYRE|The lyre was a stringed instrument of ancient Greece, often linked with Apollo.
+TUBA|The tuba is the deepest-sounding member of the brass family.
+DUET|A duet is a piece for two performers, from the Italian 'duetto'.
+LUTE|The lute was hugely popular in Renaissance Europe and came from the Arabic oud.

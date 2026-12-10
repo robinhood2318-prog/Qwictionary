@@ -1,0 +1,77 @@
+ARMS|Your arm span, fingertip to fingertip, is usually close to your height.
+BACK|The human spine has 33 vertebrae at birth; some fuse later on.
+BODY|An adult body contains roughly 5 litres of blood.
+FACE|Humans have more than 40 muscles in the face, letting us make thousands of expressions.
+GUMS|Bleeding gums were an early sign of scurvy, the disease of sailors who lacked vitamin C.
+HAND|Each hand has 27 bones, so a quarter of your bones are in your hands.
+HEAD|A baby's head is about a quarter of its body length; an adult's is about an eighth.
+HIPS|The hip is a ball-and-socket joint, one of the most mobile joints in the body.
+JAWS|The masseter, which closes the jaw, is one of the strongest muscles for its size.
+LEGS|The thigh bone, or femur, is the longest and strongest bone in the body.
+LIPS|Lips look red because the skin there is very thin, letting blood vessels show through.
+NAIL|Fingernails grow faster than toenails, by about three or four times.
+NECK|A giraffe has the same number of neck bones as you: seven.
+TOES|The big toe takes a large share of your weight as you push off when walking.
+CHEW|Chewing food well starts digestion, as saliva begins breaking down starch.
+COLD|Colds are caused by viruses, so antibiotics do nothing against them.
+CURE|Quinine, from the bark of the cinchona tree, was the first effective treatment for malaria.
+DOSE|'The dose makes the poison' is an idea credited to the 16th-century physician Paracelsus.
+DRUG|The word 'drug' may come from the Old French 'drogue', meaning supplies or dried goods.
+PILL|The first sugar-coated pills appeared in the 1800s to hide bitter tastes.
+SCAR|Scar tissue is made of collagen laid down in a different pattern from normal skin, and is never quite as strong.
+ACHE|Ice-cream headaches happen when cold food chills the roof of the mouth, triggering rapid changes in blood vessels.
+CLOT|Blood clots form when a protein called fibrin weaves a mesh that traps blood cells.
+DIET|The word 'diet' comes from the Greek 'diaita', meaning a way of life.
+GERM|Louis Pasteur's experiments in the 1860s helped prove that germs, not 'bad air', cause many diseases.
+WARD|Florence Nightingale improved hospital wards by insisting on fresh air, cleanliness and good records.
+LENS|The lens in your eye flips the image upside down; your brain turns it the right way up.
+MOLD|Penicillin was discovered in 1928 when Alexander Fleming noticed mould killing bacteria on a dish.
+ZINC|Zinc is used to coat steel so it doesn't rust, a process called galvanising.
+LEAD|Roman water pipes were often made of lead; the word 'plumber' comes from 'plumbum', Latin for lead.
+HEAT|Heat always flows from a hotter object to a colder one, never the other way on its own.
+WAVE|Sound waves need something to travel through, which is why space is silent.
+SPIN|Electrons have a property called 'spin', even though they aren't literally spinning.
+GLOW|Glow-sticks shine through a chemical reaction, not heat; this is called chemiluminescence.
+DUST|Dust from the Sahara blows across the Atlantic and helps fertilise the Amazon rainforest.
+FOAM|Sea foam forms when waves churn water containing dissolved proteins and other organic matter.
+GEMS|Rubies and sapphires are the same mineral, corundum, coloured by different traces of other elements.
+JADE|'Jade' is really two different minerals: jadeite and nephrite.
+OPAL|Opals contain water, often several percent by weight, trapped in tiny silica spheres.
+RUBY|The first working laser, built in 1960, used a ruby crystal.
+COAL|Much of the world's coal formed from swamp forests about 300 million years ago.
+CLAY|Clay is made of tiny flat mineral particles that slide over each other when wet, which is why it can be moulded.
+ROCK|The oldest known pieces of Earth, zircon crystals from Australia, are about 4.4 billion years old.
+SILT|Silt grains are finer than sand but coarser than clay.
+PEAT|Peat bogs can preserve bodies for thousands of years, such as Tollund Man in Denmark.
+GULF|The Gulf Stream carries warm water across the Atlantic, keeping north-west Europe milder than other places at the same latitude.
+CAPE|The Cape of Good Hope is not the southern tip of Africa; Cape Agulhas is further south.
+DUSK|Dusk is the darkest stage of twilight, just before night.
+DAWN|Many birds sing most loudly at dawn, a burst of song called the dawn chorus.
+GALE|On the Beaufort scale, a gale is force 8, with winds of about 62 to 74 km per hour.
+MIST|Mist and fog are the same thing; it is called fog when you can't see further than a kilometre.
+GUST|A gust is a brief burst of wind lasting less than about 20 seconds.
+POLE|The North Pole sits on floating sea ice, while the South Pole sits on a thick ice sheet over land.
+EAST|The Sun rises roughly in the east because Earth spins from west to east.
+MAPS|Mercator's famous 1569 map makes Greenland look as big as Africa, which is about 14 times larger.
+PERU|Peru is home to Machu Picchu, a 15th-century Inca citadel high in the Andes.
+CUBA|Cuba is the largest island in the Caribbean.
+CHAD|Lake Chad in Africa has shrunk dramatically since the 1960s.
+IRAN|Iran was known to the outside world as Persia until 1935.
+MALI|The medieval Mali Empire's ruler Mansa Musa is often called one of the richest people in history.
+LAOS|Laos is the only landlocked country in South-East Asia.
+NILE|The Nile flows north, ending in a delta on the Mediterranean.
+ROME|According to legend, Rome was founded by Romulus in 753 BC.
+LIMA|Lima, the capital of Peru, is one of the driest capital cities in the world.
+BERN|Bern, not Zurich or Geneva, is the seat of Switzerland's government.
+AGRA|The Taj Mahal in Agra was built by Shah Jahan in memory of his wife Mumtaz Mahal.
+INCA|The Inca kept records using 'quipu', knotted cords of different colours.
+MAYA|The Maya developed a writing system and a sophisticated calendar, and used a symbol for zero.
+CZAR|'Czar' or 'tsar' comes from the Latin 'Caesar'.
+KING|England's King Henry VIII had six wives.
+DUKE|'Duke' comes from the Latin 'dux', meaning leader.
+LORD|'Lord' comes from Old English 'hlafweard', meaning loaf-keeper.
+LADY|'Lady' comes from Old English 'hlaefdige', meaning loaf-kneader.
+TSAR|Russia's last tsar, Nicholas II, abdicated in 1917.
+FLAG|Nepal's flag is the only national flag that isn't rectangular.
+MYTH|The word 'myth' comes from the Greek 'mythos', meaning story or speech.
+THOR|Thursday is named after Thor, the Norse god of thunder.

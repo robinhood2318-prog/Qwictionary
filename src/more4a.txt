@@ -1,0 +1,80 @@
+ANTS|Leafcutter ants don't eat leaves. They chew them up to grow a fungus garden, and eat the fungus.
+APES|Apes, unlike most monkeys, have no tail.
+BATS|Bats are the only mammals capable of true, sustained flight.
+BEAK|A bird's beak is bone covered with a thin, constantly growing layer of keratin.
+BIRD|Birds are living dinosaurs, descended from small feathered theropods.
+BUGS|To a biologist, a 'true bug' is a specific insect group with sucking mouthparts, such as aphids and cicadas.
+CLAW|Cats scratch partly to shed the worn outer layers of their claws.
+COLT|A colt is a young male horse, usually under four years old.
+CUBS|Newborn giant pandas are pink, blind and weigh only about 100 grams.
+DOGS|A dog's nose print is unique, rather like a human fingerprint.
+DOVE|Doves and pigeons feed their chicks 'crop milk', a rich secretion from the throat.
+DUCK|Ducks stay waterproof by spreading oil from a gland near the tail over their feathers.
+EMUS|Male emus sit on the eggs for about eight weeks, barely eating or drinking.
+FAWN|A fawn's white spots help it hide in dappled forest light.
+FLEA|A flea can jump more than 100 times its own body length.
+FOAL|A newborn foal can usually stand and walk within an hour or two.
+HARE|Baby hares are born furry with open eyes; baby rabbits are born naked and blind.
+HAWK|Many hawks see far more sharply than humans, spotting prey from great heights.
+HENS|Brown eggs and white eggs taste the same; shell colour depends on the hen's breed.
+IBEX|Alpine ibex can climb almost vertical dam walls to lick salt from the stone.
+LAMB|A lamb is a sheep under a year old.
+LARK|Skylarks sing as they hover high in the sky, sometimes for several minutes.
+LION|Lions are the only big cats that live in large family groups, called prides.
+LYNX|A lynx's huge furry paws work like snowshoes.
+MICE|A house mouse can squeeze through a gap about the width of a pencil.
+MINK|Mink are semi-aquatic and have partly webbed feet.
+NEWT|Some newts can regrow lost legs, parts of their eyes and even heart tissue.
+ORCA|Orcas, or killer whales, are actually the largest members of the dolphin family.
+PUMA|The puma holds a record for the most names of any animal, including cougar and mountain lion.
+SEAL|Elephant seals can dive more than 1,500 metres deep.
+SLUG|Slugs make different kinds of slime: one for gliding along and a stickier one for defence.
+STAG|A stag grows a new set of antlers every year, one of the fastest-growing tissues in any animal.
+TOAD|Toads ooze bitter toxins from glands behind their eyes to put off predators.
+TUNA|Bluefin tuna keep their muscles warmer than the surrounding sea.
+VOLE|Kestrels can see ultraviolet light, which may help them track voles by their urine trails.
+WORM|Earthworms breathe through their skin, which must stay moist.
+WREN|The tiny wren has one of the loudest songs for its size of any bird.
+YAKS|Yaks are built for thin air, living comfortably above 4,000 metres.
+CALF|A blue whale calf can gain about 90 kg a day on its mother's milk.
+HIVE|A honeybee hive can hold tens of thousands of bees but only one queen.
+MARE|A mare is pregnant for about eleven months.
+OXEN|'Oxen' is one of the last English plurals ending in -en, like 'children'.
+PONY|A pony is usually defined as a horse shorter than 14.2 hands, about 147 cm, at the shoulder.
+TERN|Arctic terns make the longest known migration, flying between the Arctic and Antarctic every year.
+KITE|Red kites were reintroduced to England from 1989 and are now a common sight again.
+ROSE|Rose hips, the fruit of the rose, are rich in vitamin C.
+FERN|Ferns spread by spores rather than seeds, and their ancestors are older than the dinosaurs.
+PINE|Some pine cones only open to release their seeds after the heat of a fire.
+PALM|Coconuts can float across oceans for months and still sprout when they wash ashore.
+LEAF|Autumn leaves turn yellow as green chlorophyll breaks down, revealing pigments that were there all along.
+OAKS|A big oak can drop tens of thousands of acorns in a good year.
+VINE|Grape vines can keep bearing fruit for more than a century.
+HERB|Botanically, a herb is any plant without a woody stem, which makes the banana plant a giant herb.
+SAGE|Sage's Latin name, Salvia, comes from 'salvere', meaning to be healthy.
+CAKE|The word 'cake' comes from the Old Norse 'kaka'.
+PIES|Medieval pie crusts, called 'coffins', were often thick cases not meant to be eaten.
+SODA|Joseph Priestley invented a way to make fizzy water in 1767.
+DATE|Date palms have been farmed for thousands of years, making them one of the oldest cultivated fruits.
+PLUM|Prunes are dried plums, made from varieties sweet enough to dry without fermenting.
+PEAR|Pears ripen best after picking; left on the tree they often turn gritty.
+OKRA|Okra is called 'lady's finger' in India and many other countries.
+FORK|Table forks were slow to catch on in England and only became common in the 1600s.
+OVEN|The microwave oven came from radar research after Percy Spencer noticed a chocolate bar melting in his pocket.
+SOAP|Soap works because each molecule has one end that clings to water and one that clings to grease.
+BATH|The English city of Bath is named after its Roman baths, fed by natural hot springs.
+SOFA|'Sofa' comes from the Arabic 'suffa', a raised platform covered with cushions.
+KEYS|Some of the oldest known locks and keys come from ancient Egypt and Mesopotamia, around 4,000 years ago.
+LAMP|Before electric light, oil from whales was a prized lamp fuel.
+BOAT|The Pesse canoe, found in the Netherlands, is about 10,000 years old: one of the oldest known boats.
+SHIP|A ship's speed is measured in knots, after sailors counting knots on a rope let out behind the ship.
+TAXI|'Taxi' is short for 'taximeter cab', named after the meter that works out the fare.
+BIKE|The 'safety bicycle' of the 1880s, with a chain and two equal wheels, set the shape of bikes ever since.
+MASK|The Venetian carnival let people in masks mix freely, whatever their rank.
+RING|Wedding rings are traditionally worn on the fourth finger of the left hand, from an old belief in a vein leading to the heart.
+TOYS|The yo-yo is one of the oldest known toys and appears on ancient Greek pottery.
+DICE|Some of the oldest known dice, about 5,000 years old, were found at the 'Burnt City' in Iran.
+DRUM|West African talking drums can imitate the rising and falling tones of speech.
+HARP|Harps were played in ancient Mesopotamia about 4,500 years ago.
+POEM|The Epic of Gilgamesh, from ancient Mesopotamia, is one of the oldest surviving works of literature.
+FILM|The first feature-length film, 'The Story of the Kelly Gang', was made in Australia in 1906.

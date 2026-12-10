@@ -1,0 +1,6 @@
+{
+  "appId": "com.robinhood.wordsleuth",
+  "appName": "Wordsleuth",
+  "webDir": "www",
+  "android": { "backgroundColor": "#f4efe6" }
+}

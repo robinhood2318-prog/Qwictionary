@@ -1,0 +1,35 @@
+ALTAR|Many medieval cathedrals were built facing east, so the altar pointed towards the rising sun.
+ARMOR|A full suit of medieval plate armour weighed roughly 20 to 25 kg, spread across the body.
+BARON|'Baron' was originally a title for a king's tenant who held land directly from the crown.
+BLADE|Damascus steel blades were famous for their wavy patterns and toughness.
+CROWN|St Edward's Crown, used in British coronations, weighs over 2 kg.
+FABLE|Aesop's fables, like 'The Tortoise and the Hare', have been told for about 2,500 years.
+GUILD|Medieval guilds controlled trades like weaving and baking, training apprentices for years.
+LANCE|Jousting knights aimed to shatter their wooden lances on an opponent's shield.
+MEDAL|Olympic gold medals are mostly silver, with a coating of gold.
+QUEST|The quest for the Holy Grail is a central story in King Arthur legends.
+REIGN|Queen Elizabeth II reigned for 70 years, longer than any other British monarch.
+SWORD|In Arthurian legend, Excalibur was given to Arthur by the Lady of the Lake.
+TOMBS|The Valley of the Kings in Egypt holds over 60 royal tombs.
+TRUCE|During the Christmas truce of 1914, some soldiers on the Western Front left their trenches to meet in no man's land.
+DANCE|Ballet developed in the royal courts of Renaissance Italy and France.
+FLUTE|Flutes carved from bird bone and mammoth ivory, around 40,000 years old, are among the oldest known instruments.
+LYRIC|'Lyric' comes from the lyre, which accompanied sung poems in ancient Greece.
+OPERA|The first opera generally recognised is Jacopo Peri's 'Dafne', from about 1598.
+TEMPO|Most pop songs have a tempo between about 100 and 130 beats per minute.
+WALTZ|The waltz was considered scandalous when it became popular in the early 1800s, because dancers held each other closely.
+BANJO|The banjo has its roots in instruments brought to the Americas by enslaved West Africans.
+CHORD|A chord needs at least three different notes played together, in most definitions.
+DISCO|Disco took its name from the French 'discothèque', a record library.
+MOVIE|The first public film screening for a paying audience was by the Lumière brothers in Paris in 1895.
+STAGE|Shakespeare's Globe Theatre burned down in 1613 when a cannon fired during a play set the thatch alight.
+CLOWN|Joseph Grimaldi, a famous English clown of the early 1800s, inspired the nickname 'Joey' for clowns.
+COMIC|The first issue of 'Action Comics' in 1938 introduced Superman.
+NOVEL|'The Tale of Genji', written by Murasaki Shikibu around 1010, is often called the world's first novel.
+MURAL|The Sistine Chapel ceiling, painted by Michelangelo between 1508 and 1512, covers about 500 square metres.
+PHOTO|The oldest surviving camera photograph was taken by Nicéphore Niépce around 1826–27 and needed hours of exposure.
+CARDS|A standard deck has 52 cards, and the number of possible shuffled orders is a 68-digit number.
+RUGBY|Rugby is named after Rugby School in England, where the game developed in the 1800s.
+BOXER|Boxing gloves became standard after the Queensberry Rules were published in 1867.
+MOUNT|Mount Everest was named after George Everest, a British surveyor who pronounced his name 'Eve-rest'.
+PRIZE|The Nobel Prizes were first awarded in 1901.
